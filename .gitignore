@@ -1,0 +1,15 @@
+.env
+.env.*.bak
+__pycache__/
+*.pt
+*.onnx
+videos/**/*.mp4
+videos/**/*.avi
+videos/raw/
+runs/
+runs_*.log
+.venv/
+.pytest_cache/
+
+# personal interview prep (kept local)
+INTERVIEW_NOTES.md

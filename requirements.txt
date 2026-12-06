@@ -1,0 +1,16 @@
+pymongo>=4.10
+python-dotenv>=1.0
+numpy
+opencv-python
+ultralytics>=8.3
+lap>=0.5.12
+torch
+torchvision
+streamlit>=1.40
+pydeck
+plotly
+pandas
+imageio-ffmpeg
+pytest
+# Recommended (better Re-ID model, OSNet). Install separately so a failure doesn't block the rest:
+#   pip install boxmot
